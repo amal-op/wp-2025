@@ -1,0 +1,77 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+@media (min-width: 768px) {
+	span.dblh__title.dblh__title-2 span {
+		font-size: 4rem;
+	}
+}
+
+/* STICKY MODULE */
+.module-sticky-side-elements {
+    background: var(--lingplus-primary-color);
+    position: fixed;
+    width: 80px;
+    right: 0;
+    top: 40%;
+	padding-block: 0.5rem;
+    border-radius: 1rem 0 0 1rem;
+}
+.side-elements span {
+    font-size: 0;
+}
+.side-elements a {
+    display: block;
+	height: 60px;
+    padding: 0.5rem 1rem;
+	text-align: center;
+	position: relative;
+}
+.side-elements a:nth-child(2)::before, .side-elements a:nth-child(2)::after {
+    content: "";
+    display: block;
+    position: absolute;
+    width: calc(100% + 2rem);
+    border-top: 1px solid #666;
+    left: -15px;
+    top: -2px;
+}
+.side-elements a:nth-child(2)::after {
+    border-bottom: 1px solid #666;
+    bottom: -2px;
+}
+.side-elements i {
+    position: relative;
+    top: 4px;
+	font-size: 1.5rem;
+	color: var(--lingplus-button-color-idle);
+	transition: all 0.3s;
+}
+.side-elements a:nth-child(2) i {
+	top: 9px;
+}
+.side-elements a:last-child i {
+	top: 13px;
+}
+.side-elements a:hover i {
+	color: #000;
+}
+.side-elements a * {
+    display: block;
+}
+.side-elements a:first-child {
+	height: 80px;
+}
+.side-elements a:first-child span {
+    font-size: 10px;
+    position: absolute;
+    bottom: 15px;
+    color: #000;
+    line-height: 1;
+    left: 0;
+}
+@media (max-width: 767px) {
+	.module-sticky-side-elements {
+		display: none;
+	}
+}</style>
+<!-- end Simple Custom CSS and JS -->

@@ -1,0 +1,14 @@
+<?php
+/**
+ * @license Apache-2.0
+ *
+ * Modified by borlabs on 12-June-2025 using {@see https://github.com/BrianHenryIE/strauss}.
+ */
+
+declare(strict_types=1);
+
+namespace Borlabs\Cookie\Dependencies\MaxMind\Exception;
+
+class IpAddressNotFoundException extends InvalidRequestException
+{
+}

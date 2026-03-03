@@ -1,0 +1,541 @@
+{
+  "__plugin-vue_export-helper.DlAUqK2U.min.js": {
+    "file": "javascript/_plugin-vue_export-helper.DlAUqK2U.min.js",
+    "name": "_plugin-vue_export-helper"
+  },
+  "_base-button.!~{00o}~.min.js": {
+    "file": "css/base-button.SpN0_16M.min.css",
+    "src": "_base-button.!~{00o}~.min.js"
+  },
+  "_base-button.GLtrkrKZ.min.js": {
+    "file": "javascript/base-button.GLtrkrKZ.min.js",
+    "name": "base-button",
+    "imports": [
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ],
+    "css": [
+      "css/base-button.SpN0_16M.min.css"
+    ]
+  },
+  "_borlabs-cookie-box.!~{009}~.min.js": {
+    "file": "css/borlabs-cookie-box.CVbhFB5v.min.css",
+    "src": "_borlabs-cookie-box.!~{009}~.min.js"
+  },
+  "_borlabs-cookie-box.D1Nc9FpW.min.js": {
+    "file": "javascript/borlabs-cookie-box.D1Nc9FpW.min.js",
+    "name": "borlabs-cookie-box",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue.DFokfMGX.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "vue/utils/use-iabtcf-vendors.ts",
+      "vue/utils/use-iabtcf-purposes.ts",
+      "vue/utils/use-special-features.ts",
+      "_x-icon.C9ALw2bE.min.js",
+      "_base-button.GLtrkrKZ.min.js",
+      "vue/utils/use-iabtcf-legitimate-interests.ts",
+      "_iabtcf.BzBQXiX-.min.js"
+    ],
+    "dynamicImports": [
+      "vue/components/layouts/dialog-details/default.vue",
+      "vue/components/layouts/dialog-details/iabtcf.vue",
+      "vue/utils/use-iabtcf-purposes.ts",
+      "vue/utils/use-iabtcf-vendors.ts",
+      "vue/utils/use-iabtcf-legitimate-interests.ts",
+      "vue/utils/use-special-features.ts",
+      "_iabtcf.BzBQXiX-.min.js",
+      "_iabtcf.BzBQXiX-.min.js",
+      "_iabtcf.BzBQXiX-.min.js",
+      "vue/components/layouts/dialog-entrance/iabtcf.vue",
+      "vue/components/layouts/dialog-entrance/iabtcf-compact.vue"
+    ],
+    "css": [
+      "css/borlabs-cookie-box.CVbhFB5v.min.css"
+    ]
+  },
+  "_consent-history-table.CS4P3YYX.min.js": {
+    "file": "javascript/consent-history-table.CS4P3YYX.min.js",
+    "name": "consent-history-table.vue_vue_type_script_setup_true_lang",
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js"
+    ]
+  },
+  "_consents.DgQJiIPJ.min.js": {
+    "file": "javascript/consents.DgQJiIPJ.min.js",
+    "name": "consents",
+    "imports": [
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js"
+    ],
+    "dynamicImports": [
+      "_iabtcf.BzBQXiX-.min.js",
+      "vue/utils/use-iabtcf-purposes.ts",
+      "vue/utils/use-special-features.ts",
+      "vue/utils/use-iabtcf-vendors.ts",
+      "vue/utils/use-iabtcf-legitimate-interests.ts",
+      "_borlabs-cookie-box.D1Nc9FpW.min.js",
+      "vue/components/borlabs-widget.vue",
+      "vue/components/borlabs-cookie-preferences.vue",
+      "vue/components/borlabs-cookie-switch-consent.vue",
+      "vue/components/borlabs-cookie-user-uid.vue",
+      "vue/components/borlabs-cookie-service-list.vue",
+      "vue/components/consent-history/consent-history-table.vue",
+      "vue/components/content-blocker/content-blocker-modal.vue",
+      "vue/components/content-blocker/provider-service-information-table.vue"
+    ]
+  },
+  "_details-header.!~{00w}~.min.js": {
+    "file": "css/details-header.CKe9Rv9k.min.css",
+    "src": "_details-header.!~{00w}~.min.js"
+  },
+  "_details-header.DMBLyTpW.min.js": {
+    "file": "javascript/details-header.DMBLyTpW.min.js",
+    "name": "details-header",
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "_service-item-table.BsyIqWNQ.min.js",
+      "_borlabs-cookie-box.D1Nc9FpW.min.js",
+      "_toggle-accordion.BfDEH3w9.min.js",
+      "_service-item-switch.DKT5XFVS.min.js"
+    ],
+    "css": [
+      "css/details-header.CKe9Rv9k.min.css"
+    ]
+  },
+  "_iabtcf-entrance-description.!~{00u}~.min.js": {
+    "file": "css/iabtcf-entrance-description.CaEh57Kg.min.css",
+    "src": "_iabtcf-entrance-description.!~{00u}~.min.js"
+  },
+  "_iabtcf-entrance-description.MQ4_-Dr2.min.js": {
+    "file": "javascript/iabtcf-entrance-description.MQ4_-Dr2.min.js",
+    "name": "iabtcf-entrance-description",
+    "imports": [
+      "_iabtcf.BzBQXiX-.min.js",
+      "_borlabs-cookie-box.D1Nc9FpW.min.js",
+      "vue/utils/use-iabtcf-purposes.ts",
+      "_non-iab-tcf-standard-notice.Cq0FRQ2T.min.js",
+      "_vue.DFokfMGX.min.js",
+      "vue/utils/use-special-features.ts",
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ],
+    "css": [
+      "css/iabtcf-entrance-description.CaEh57Kg.min.css"
+    ]
+  },
+  "_iabtcf.BzBQXiX-.min.js": {
+    "file": "javascript/iabtcf.BzBQXiX-.min.js",
+    "name": "iabtcf",
+    "isDynamicEntry": true,
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  },
+  "_modal-manager.wbFUhnIK.min.js": {
+    "file": "javascript/modal-manager.wbFUhnIK.min.js",
+    "name": "modal-manager",
+    "imports": [
+      "_vue.DFokfMGX.min.js"
+    ]
+  },
+  "_non-iab-tcf-standard-notice.Cq0FRQ2T.min.js": {
+    "file": "javascript/non-iab-tcf-standard-notice.Cq0FRQ2T.min.js",
+    "name": "non-iab-tcf-standard-notice",
+    "imports": [
+      "_vue.DFokfMGX.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_borlabs-cookie-box.D1Nc9FpW.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ]
+  },
+  "_observer.CBDo9eU2.min.js": {
+    "file": "javascript/observer.CBDo9eU2.min.js",
+    "name": "observer",
+    "imports": [
+      "_vue.DFokfMGX.min.js"
+    ]
+  },
+  "_service-item-switch.DKT5XFVS.min.js": {
+    "file": "javascript/service-item-switch.DKT5XFVS.min.js",
+    "name": "service-item-switch",
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ]
+  },
+  "_service-item-table.!~{00q}~.min.js": {
+    "file": "css/service-item-table.pO-2VnK9.min.css",
+    "src": "_service-item-table.!~{00q}~.min.js"
+  },
+  "_service-item-table.BsyIqWNQ.min.js": {
+    "file": "javascript/service-item-table.BsyIqWNQ.min.js",
+    "name": "service-item-table",
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ],
+    "css": [
+      "css/service-item-table.pO-2VnK9.min.css"
+    ]
+  },
+  "_toggle-accordion.BfDEH3w9.min.js": {
+    "file": "javascript/toggle-accordion.BfDEH3w9.min.js",
+    "name": "toggle-accordion",
+    "imports": [
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ]
+  },
+  "_vue.DFokfMGX.min.js": {
+    "file": "javascript/vue.DFokfMGX.min.js",
+    "name": "vue"
+  },
+  "_x-icon.C9ALw2bE.min.js": {
+    "file": "javascript/x-icon.C9ALw2bE.min.js",
+    "name": "x-icon",
+    "imports": [
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ]
+  },
+  "scss/admin/wordpress-admin.scss": {
+    "file": "css/wordpress-admin.3cUMdvYp.min.css",
+    "src": "scss/admin/wordpress-admin.scss",
+    "isEntry": true
+  },
+  "scss/frontend/borlabs-cookie.scss": {
+    "file": "css/borlabs-cookie.Xuu84CUd.min.css",
+    "src": "scss/frontend/borlabs-cookie.scss",
+    "isEntry": true
+  },
+  "typescript/admin/borlabs-cookie-admin.ts": {
+    "file": "javascript/borlabs-cookie-admin.min.js",
+    "name": "borlabs-cookie-admin",
+    "src": "typescript/admin/borlabs-cookie-admin.ts",
+    "isEntry": true,
+    "imports": [
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js"
+    ]
+  },
+  "typescript/frontend/borlabs-cookie-debug-console.ts": {
+    "file": "javascript/borlabs-cookie-debug-console.min.js",
+    "name": "borlabs-cookie-debug-console",
+    "src": "typescript/frontend/borlabs-cookie-debug-console.ts",
+    "isEntry": true
+  },
+  "typescript/frontend/borlabs-cookie-iabtcf.ts": {
+    "file": "javascript/borlabs-cookie-iabtcf.min.js",
+    "name": "borlabs-cookie-iabtcf",
+    "src": "typescript/frontend/borlabs-cookie-iabtcf.ts",
+    "isEntry": true,
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_iabtcf.BzBQXiX-.min.js",
+      "_vue.DFokfMGX.min.js"
+    ]
+  },
+  "typescript/frontend/borlabs-cookie-legacy-backward-compatibility.ts": {
+    "file": "javascript/borlabs-cookie-legacy-backward-compatibility.min.js",
+    "name": "borlabs-cookie-legacy-backward-compatibility",
+    "src": "typescript/frontend/borlabs-cookie-legacy-backward-compatibility.ts",
+    "isEntry": true,
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js"
+    ]
+  },
+  "typescript/frontend/borlabs-cookie-prioritize.ts": {
+    "file": "javascript/borlabs-cookie-prioritize.min.js",
+    "name": "borlabs-cookie-prioritize",
+    "src": "typescript/frontend/borlabs-cookie-prioritize.ts",
+    "isEntry": true
+  },
+  "typescript/frontend/borlabs-cookie.ts": {
+    "file": "javascript/borlabs-cookie.min.js",
+    "name": "borlabs-cookie",
+    "src": "typescript/frontend/borlabs-cookie.ts",
+    "isEntry": true,
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js"
+    ]
+  },
+  "vue/components/borlabs-cookie-preferences.vue": {
+    "file": "javascript/borlabs-cookie-preferences.Noh9HbnT.min.js",
+    "name": "borlabs-cookie-preferences",
+    "src": "vue/components/borlabs-cookie-preferences.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_base-button.GLtrkrKZ.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  },
+  "vue/components/borlabs-cookie-service-list.vue": {
+    "file": "javascript/borlabs-cookie-service-list.DR0ntQh7.min.js",
+    "name": "borlabs-cookie-service-list",
+    "src": "vue/components/borlabs-cookie-service-list.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_service-item-table.BsyIqWNQ.min.js",
+      "_service-item-switch.DKT5XFVS.min.js",
+      "_toggle-accordion.BfDEH3w9.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ]
+  },
+  "vue/components/borlabs-cookie-switch-consent.vue": {
+    "file": "javascript/borlabs-cookie-switch-consent.COkP0l2t.min.js",
+    "name": "borlabs-cookie-switch-consent",
+    "src": "vue/components/borlabs-cookie-switch-consent.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_service-item-switch.DKT5XFVS.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  },
+  "vue/components/borlabs-cookie-user-uid.vue": {
+    "file": "javascript/borlabs-cookie-user-uid.DU6VOzF5.min.js",
+    "name": "borlabs-cookie-user-uid",
+    "src": "vue/components/borlabs-cookie-user-uid.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  },
+  "vue/components/borlabs-widget.vue": {
+    "file": "javascript/borlabs-widget.Cpgefloh.min.js",
+    "name": "borlabs-widget",
+    "src": "vue/components/borlabs-widget.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue.DFokfMGX.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  },
+  "vue/components/consent-history/consent-history-table.vue": {
+    "file": "javascript/consent-history-table.CloB207Y.min.js",
+    "name": "consent-history-table",
+    "src": "vue/components/consent-history/consent-history-table.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_consent-history-table.CS4P3YYX.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js"
+    ]
+  },
+  "vue/components/content-blocker/content-blocker-modal.vue": {
+    "file": "javascript/content-blocker-modal.u2u0X1N8.min.js",
+    "name": "content-blocker-modal",
+    "src": "vue/components/content-blocker/content-blocker-modal.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_modal-manager.wbFUhnIK.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_x-icon.C9ALw2bE.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ],
+    "css": [
+      "css/content-blocker-modal.BrcV31gS.min.css"
+    ]
+  },
+  "vue/components/content-blocker/provider-service-information-table.vue": {
+    "file": "javascript/provider-service-information-table.FYLlv-i1.min.js",
+    "name": "provider-service-information-table",
+    "src": "vue/components/content-blocker/provider-service-information-table.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_consents.DgQJiIPJ.min.js",
+      "_modal-manager.wbFUhnIK.min.js",
+      "_service-item-table.BsyIqWNQ.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_x-icon.C9ALw2bE.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js"
+    ],
+    "css": [
+      "css/provider-service-information-table.Ck5C8rlW.min.css"
+    ]
+  },
+  "vue/components/layouts/dialog-details/default.vue": {
+    "file": "javascript/default.6RdXPYMr.min.js",
+    "name": "default",
+    "src": "vue/components/layouts/dialog-details/default.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue.DFokfMGX.min.js",
+      "_details-header.DMBLyTpW.min.js",
+      "_borlabs-cookie-box.D1Nc9FpW.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "_consent-history-table.CS4P3YYX.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_service-item-table.BsyIqWNQ.min.js",
+      "_toggle-accordion.BfDEH3w9.min.js",
+      "_service-item-switch.DKT5XFVS.min.js",
+      "vue/utils/use-iabtcf-vendors.ts",
+      "_iabtcf.BzBQXiX-.min.js",
+      "vue/utils/use-iabtcf-purposes.ts",
+      "vue/utils/use-special-features.ts",
+      "_x-icon.C9ALw2bE.min.js",
+      "_base-button.GLtrkrKZ.min.js",
+      "vue/utils/use-iabtcf-legitimate-interests.ts"
+    ]
+  },
+  "vue/components/layouts/dialog-details/iabtcf.vue": {
+    "file": "javascript/iabtcf.BewoVmin.min.js",
+    "name": "iabtcf",
+    "src": "vue/components/layouts/dialog-details/iabtcf.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue.DFokfMGX.min.js",
+      "_details-header.DMBLyTpW.min.js",
+      "_borlabs-cookie-box.D1Nc9FpW.min.js",
+      "_non-iab-tcf-standard-notice.Cq0FRQ2T.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_iabtcf.BzBQXiX-.min.js",
+      "vue/utils/use-iabtcf-purposes.ts",
+      "vue/utils/use-iabtcf-legitimate-interests.ts",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "vue/utils/use-iabtcf-vendors.ts",
+      "_service-item-switch.DKT5XFVS.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_service-item-table.BsyIqWNQ.min.js",
+      "_toggle-accordion.BfDEH3w9.min.js",
+      "vue/utils/use-special-features.ts",
+      "_consent-history-table.CS4P3YYX.min.js",
+      "_x-icon.C9ALw2bE.min.js",
+      "_base-button.GLtrkrKZ.min.js"
+    ],
+    "css": [
+      "css/iabtcf.DT3FVEyg.min.css"
+    ]
+  },
+  "vue/components/layouts/dialog-entrance/iabtcf-compact.vue": {
+    "file": "javascript/iabtcf-compact.C-wFqft0.min.js",
+    "name": "iabtcf-compact",
+    "src": "vue/components/layouts/dialog-entrance/iabtcf-compact.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_borlabs-cookie-box.D1Nc9FpW.min.js",
+      "_iabtcf-entrance-description.MQ4_-Dr2.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "vue/utils/use-iabtcf-vendors.ts",
+      "_iabtcf.BzBQXiX-.min.js",
+      "vue/utils/use-iabtcf-purposes.ts",
+      "vue/utils/use-special-features.ts",
+      "_x-icon.C9ALw2bE.min.js",
+      "_base-button.GLtrkrKZ.min.js",
+      "vue/utils/use-iabtcf-legitimate-interests.ts",
+      "_non-iab-tcf-standard-notice.Cq0FRQ2T.min.js"
+    ]
+  },
+  "vue/components/layouts/dialog-entrance/iabtcf.vue": {
+    "file": "javascript/iabtcf.CnPchXjx.min.js",
+    "name": "iabtcf",
+    "src": "vue/components/layouts/dialog-entrance/iabtcf.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_borlabs-cookie-box.D1Nc9FpW.min.js",
+      "_iabtcf-entrance-description.MQ4_-Dr2.min.js",
+      "_observer.CBDo9eU2.min.js",
+      "_vue.DFokfMGX.min.js",
+      "__plugin-vue_export-helper.DlAUqK2U.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "vue/utils/use-iabtcf-vendors.ts",
+      "_iabtcf.BzBQXiX-.min.js",
+      "vue/utils/use-iabtcf-purposes.ts",
+      "vue/utils/use-special-features.ts",
+      "_x-icon.C9ALw2bE.min.js",
+      "_base-button.GLtrkrKZ.min.js",
+      "vue/utils/use-iabtcf-legitimate-interests.ts",
+      "_non-iab-tcf-standard-notice.Cq0FRQ2T.min.js"
+    ]
+  },
+  "vue/utils/use-iabtcf-legitimate-interests.ts": {
+    "file": "javascript/use-iabtcf-legitimate-interests.BhhuQjWV.min.js",
+    "name": "use-iabtcf-legitimate-interests",
+    "src": "vue/utils/use-iabtcf-legitimate-interests.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_iabtcf.BzBQXiX-.min.js",
+      "_vue.DFokfMGX.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  },
+  "vue/utils/use-iabtcf-purposes.ts": {
+    "file": "javascript/use-iabtcf-purposes.kteHqYd3.min.js",
+    "name": "use-iabtcf-purposes",
+    "src": "vue/utils/use-iabtcf-purposes.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "vue/utils/use-iabtcf-vendors.ts",
+      "_vue.DFokfMGX.min.js",
+      "_iabtcf.BzBQXiX-.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  },
+  "vue/utils/use-iabtcf-vendors.ts": {
+    "file": "javascript/use-iabtcf-vendors.B8MIaGWJ.min.js",
+    "name": "use-iabtcf-vendors",
+    "src": "vue/utils/use-iabtcf-vendors.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_iabtcf.BzBQXiX-.min.js",
+      "_vue.DFokfMGX.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  },
+  "vue/utils/use-special-features.ts": {
+    "file": "javascript/use-special-features.-UdSEZDR.min.js",
+    "name": "use-special-features",
+    "src": "vue/utils/use-special-features.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "vue/utils/use-iabtcf-vendors.ts",
+      "_vue.DFokfMGX.min.js",
+      "_iabtcf.BzBQXiX-.min.js",
+      "_consents.DgQJiIPJ.min.js",
+      "_observer.CBDo9eU2.min.js"
+    ]
+  }
+}
